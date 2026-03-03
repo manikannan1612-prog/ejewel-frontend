@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6d365"></stop>
+      <stop offset="100%" stop-color="#c99700"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" fill="#000000"></rect>
+
+  <!-- Left Wing -->
+  <path d="M90 120 L190 180 L190 330 L90 390 Z" fill="url(#goldGradient)"></path>
+
+  <!-- Center Left -->
+  <path d="M190 180 L256 220 L256 330 L190 330 Z" fill="url(#goldGradient)"></path>
+
+  <!-- Center Right -->
+  <path d="M256 220 L322 180 L322 330 L256 330 Z" fill="url(#goldGradient)"></path>
+
+  <!-- Right Wing -->
+  <path d="M322 180 L422 120 L422 390 L322 330 Z" fill="url(#goldGradient)"></path>
+</svg>
